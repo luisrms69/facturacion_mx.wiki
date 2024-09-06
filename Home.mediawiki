@@ -1,1 +1,3 @@
 Welcome to the facturacion_mx wiki!
+
+Documentación de committs <nuevo>
