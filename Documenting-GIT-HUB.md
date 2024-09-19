@@ -1,4 +1,4 @@
-Comitt summary coding
+# Comitt summary coding
 
 feat: -> Regular code updates, new code
 refactor: -> Major code update
